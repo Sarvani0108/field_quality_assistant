@@ -1,0 +1,56 @@
+{
+  "n_records": 4000,
+  "k": 5,
+  "retrieval": {
+    "bm25": {
+      "hit_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "mrr": 1.0
+    },
+    "dense": {
+      "hit_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "mrr": 1.0
+    },
+    "hybrid": {
+      "hit_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "mrr": 1.0
+    }
+  },
+  "refusal": {
+    "correct_refusal_rate_on_unanswerable": 1.0,
+    "false_refusal_rate_on_answerable": 0.0
+  },
+  "classifier": {
+    "macro_f1": 1.0,
+    "per_make_macro_f1": {
+      "AUDI": 1.0,
+      "BMW": 1.0,
+      "FORD": 1.0,
+      "PORSCHE": 1.0,
+      "TOYOTA": 1.0
+    },
+    "max_gap_between_makes": 0.0
+  },
+  "emerging_top3": [
+    {
+      "make": "AUDI",
+      "model": "E-TRON",
+      "component": "Electrical System",
+      "growth_ratio": 8.22
+    },
+    {
+      "make": "PORSCHE",
+      "model": "TAYCAN",
+      "component": "Electrical System",
+      "growth_ratio": 2.67
+    },
+    {
+      "make": "FORD",
+      "model": "F-150",
+      "component": "Steering",
+      "growth_ratio": 2.45
+    }
+  ]
+}

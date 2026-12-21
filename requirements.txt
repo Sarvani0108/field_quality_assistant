@@ -1,0 +1,11 @@
+pandas
+scikit-learn
+rank_bm25
+requests
+fastapi
+uvicorn
+streamlit
+pytest
+httpx
+# optional, for real multilingual dense embeddings (DE/EN):
+# sentence-transformers
